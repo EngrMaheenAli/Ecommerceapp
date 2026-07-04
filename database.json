@@ -1,0 +1,282 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Apparel",
+      "description": "Trendy and comfortable clothing"
+    },
+    {
+      "id": "cat-2",
+      "name": "Footwear",
+      "description": "Stylish shoes, sneakers, and boots"
+    },
+    {
+      "id": "cat-3",
+      "name": "Electronics",
+      "description": "Modern gadgets and premium sound gear"
+    },
+    {
+      "id": "cat-4",
+      "name": "Watches",
+      "description": "Timeless and elegant watches"
+    },
+    {
+      "id": "cat-5",
+      "name": "Accessories",
+      "description": "Bags, caps, wallets, and more"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Classic Red Running Shoes",
+      "description": "Experience lightweight comfort with these premium red running sneakers. Built with breathable mesh upper, responsive cushioning, and durable traction outsole. Perfect for daily jogs and casual wear.",
+      "price": 89.99,
+      "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-2",
+      "stock": 25,
+      "rating": 4.8,
+      "reviewCount": 3,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-2",
+      "name": "Premium Red Cotton Hoodie",
+      "description": "Wrap yourself in warmth with our classic red hoodie. Made of 100% premium combed cotton, featuring a cozy fleece lining, adjustable drawstring hood, and spacious kangaroo pocket.",
+      "price": 49.99,
+      "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-1",
+      "stock": 40,
+      "rating": 4.5,
+      "reviewCount": 2,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-3",
+      "name": "Minimalist Sleek Smartwatch",
+      "description": "Stay connected in style. This modern watch features an elegant round face, premium leather band, heart rate tracker, blood oxygen sensor, and a vibrant active display with 7-day battery life.",
+      "price": 129.99,
+      "imageUrl": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-4",
+      "stock": 12,
+      "rating": 4.2,
+      "reviewCount": 1,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-4",
+      "name": "Elegant Off-White T-Shirt",
+      "description": "The ultimate basic. Crafted from soft, breathable organic cotton, this slim-fit t-shirt features a clean crew neck and double-stitched hems. Highly versatile for any layering or standalone styling.",
+      "price": 24.99,
+      "imageUrl": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-1",
+      "stock": 50,
+      "rating": 4.6,
+      "reviewCount": 2,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-5",
+      "name": "Pro Wireless Headphones",
+      "description": "Immerse yourself in rich, high-fidelity sound. These studio headphones feature active noise cancellation (ANC), plush memory foam earcups, Bluetooth 5.2, and up to 40 hours of playtime.",
+      "price": 179.99,
+      "imageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-3",
+      "stock": 15,
+      "rating": 4.7,
+      "reviewCount": 1,
+      "isFeatured": false
+    },
+    {
+      "id": "prod-6",
+      "name": "Urban Explorer Red Backpack",
+      "description": "Designed for the modern commuter. This heavy-duty water-resistant red canvas backpack features a padded 15.6-inch laptop compartment, ergonomic shoulder straps, and quick-access utility pockets.",
+      "price": 59.99,
+      "imageUrl": "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-5",
+      "stock": 18,
+      "rating": 4.4,
+      "reviewCount": 1,
+      "isFeatured": false
+    },
+    {
+      "id": "prod-7",
+      "name": "Retro Crimson Baseball Cap",
+      "description": "Add a vintage touch to your look. Crafted from durable 6-panel twill fabric, featuring an adjustable metal buckle strap, curved visor, and soft internal sweatband. Embroidered ventilation eyelets.",
+      "price": 19.99,
+      "imageUrl": "https://images.unsplash.com/photo-1534215754734-18e55d13e346?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-5",
+      "stock": 30,
+      "rating": 4.3,
+      "reviewCount": 1,
+      "isFeatured": false
+    },
+    {
+      "id": "prod-8",
+      "name": "Genuine Leather Slim Wallet",
+      "description": "Compact utility at its finest. Made of genuine vegetable-tanned leather, featuring a sleek bifold design, 6 card slots, a cash compartment, and integrated RFID blocking security.",
+      "price": 34.99,
+      "imageUrl": "https://images.unsplash.com/photo-1601574901248-9c900ed31d0c?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-5",
+      "stock": 22,
+      "rating": 4.9,
+      "reviewCount": 2,
+      "isFeatured": false
+    },
+    {
+      "id": "prod-9",
+      "name": "Crimson Windbreaker Jacket",
+      "description": "Defy the elements in style. Engineered with windproof and water-resistant premium ripstop fabric, adjustable storm hood, zippered hand pockets, and high-contrast scarlet accent drawstrings.",
+      "price": 69.99,
+      "imageUrl": "https://images.unsplash.com/photo-1548883354-7622d03aca27?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-1",
+      "stock": 15,
+      "rating": 4.6,
+      "reviewCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-10",
+      "name": "Vanguard Leather Street Sneakers",
+      "description": "Step up your footwear game. Handcrafted with top-grain crimson leather accents, breathable perforated toe box, orthopedic soft foam insoles, and non-slip vulcanized rubber outsole.",
+      "price": 109.99,
+      "imageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-2",
+      "stock": 20,
+      "rating": 4.7,
+      "reviewCount": 0,
+      "isFeatured": false
+    },
+    {
+      "id": "prod-11",
+      "name": "Crimson LED Mechanical Keyboard",
+      "description": "Elevate your typing or gaming setup. Features clicky mechanical switches with dynamic custom crimson backlighting, durable double-shot layout keycaps, and a sleek brushed-aluminum faceplate.",
+      "price": 89.99,
+      "imageUrl": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-3",
+      "stock": 12,
+      "rating": 4.5,
+      "reviewCount": 0,
+      "isFeatured": true
+    },
+    {
+      "id": "prod-12",
+      "name": "Elite Tech Sling Bag",
+      "description": "Compact, secure, and built for life on the move. Features weather-resistant military-grade Cordura canvas, quick-access cards slot, RFID-blocking zipper pocket, and an ergonomic cross-body strap.",
+      "price": 39.99,
+      "imageUrl": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&auto=format&fit=crop&q=80",
+      "categoryId": "cat-5",
+      "stock": 25,
+      "rating": 4.8,
+      "reviewCount": 0,
+      "isFeatured": false
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "admin@redstore.com",
+      "fullName": "Store Admin",
+      "role": "Admin",
+      "createdAt": "2026-06-01T05:22:16.946Z"
+    },
+    {
+      "id": "user-regular",
+      "email": "user@redstore.com",
+      "fullName": "John Doe",
+      "role": "User",
+      "createdAt": "2026-06-16T05:22:16.946Z"
+    }
+  ],
+  "passwordHashes": {
+    "user-admin": "0b30a1abbe1886bb465501344285b2cbf7a9204a4c7aff11eabffd1d627f42f1",
+    "user-regular": "f86bacf25d27e48df23a6e5e9e4b59214549a16c4ce8b5b67808bebee165b5bb"
+  },
+  "orders": [
+    {
+      "id": "ord-1001",
+      "userId": "user-regular",
+      "userEmail": "user@redstore.com",
+      "userFullName": "John Doe",
+      "orderDate": "2026-06-29T05:22:16.946Z",
+      "totalAmount": 164.97,
+      "shippingAddress": {
+        "fullName": "John Doe",
+        "addressLine": "123 Red Street",
+        "city": "Chicago",
+        "postalCode": "60601",
+        "country": "USA",
+        "phone": "1234567890"
+      },
+      "paymentMethod": "Credit Card",
+      "status": "Delivered",
+      "items": [
+        {
+          "id": "item-1",
+          "orderId": "ord-1001",
+          "productId": "prod-1",
+          "productName": "Classic Red Running Shoes",
+          "productImage": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+          "quantity": 1,
+          "unitPrice": 89.99
+        },
+        {
+          "id": "item-2",
+          "orderId": "ord-1001",
+          "productId": "prod-2",
+          "productName": "Premium Red Cotton Hoodie",
+          "productImage": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+          "quantity": 1,
+          "unitPrice": 49.99
+        },
+        {
+          "id": "item-3",
+          "orderId": "ord-1001",
+          "productId": "prod-4",
+          "productName": "Elegant Off-White T-Shirt",
+          "productImage": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=600",
+          "quantity": 1,
+          "unitPrice": 24.99
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-1",
+      "userId": "user-regular",
+      "userFullName": "John Doe",
+      "rating": 5,
+      "comment": "The absolute best running shoes I have owned! Extremely comfortable, lightweight, and the color is amazing.",
+      "createdAt": "2026-06-26T05:22:16.946Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-1",
+      "userId": "user-admin",
+      "userFullName": "Store Admin",
+      "rating": 4,
+      "comment": "Great arch support and great quality. Highly recommend!",
+      "createdAt": "2026-06-19T05:22:16.946Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "prod-2",
+      "userId": "user-regular",
+      "userFullName": "John Doe",
+      "rating": 5,
+      "comment": "Incredibly cozy, perfect red hue. It fits true to size and stays soft even after multiple washes.",
+      "createdAt": "2026-06-28T05:22:16.946Z"
+    },
+    {
+      "id": "rev-4",
+      "productId": "prod-3",
+      "userId": "user-regular",
+      "userFullName": "John Doe",
+      "rating": 4,
+      "comment": "Very sleek look, works great with my phone. Highly satisfied!",
+      "createdAt": "2026-06-23T05:22:16.946Z"
+    }
+  ]
+}

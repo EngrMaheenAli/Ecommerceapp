@@ -1,0 +1,6 @@
+{
+  "name": "Red Store",
+  "description": "A modern and responsive e-commerce web application featuring home, product details, user auth, dynamic cart, checkout, and a full admin panel for managing catalog and orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
